@@ -16,28 +16,26 @@ $aModule = [
         'de' => 'Die Usercentrics Consent Management Platform (CMP) ermöglicht Ihnen, Ihre Marketing- und Datenstrategie
                  mit rechtlichen Anforderungen in Einklang zu bringen.</p>
                  <h2>Registrieren Sie sich deshalb jetzt bei Usercentrics</h2>  
-                 <form target="_blank" method="GET" action="https://usercentrics.com/de/preise/?partnerid=o3partnerid#business-paket">
-                     <input type="hidden" name="partnerid" value="o3partnerid">
+                 <form target="_blank" method="GET" action="https://usercentrics.com/de/preise/">
                      <input style="background: #0A2; color: #fff; font-weight: bold;" type="submit" value="Jetzt registrieren">
                      <p>
-                         Sollte ein anderer Mitarbeiter in Ihrem Unternehmen die Registrierung durchführen, bitte dabei zwingend die O3-Shop Partner-ID o3partnerid angeben, um die Integration vollständig nutzen zu können. Zu diesem Zweck können Sie diesen Link weitergeben: https://usercentrics.com/de/preise/?partnerid=o3partnerid#business-paket
+                         Sollte ein anderer Mitarbeiter in Ihrem Unternehmen die Registrierung durchführen, können Sie diesen Link weitergeben: https://usercentrics.com/de/preise/
                      </p>
                  </form>
                  ',
         'en' => 'The Usercentrics Consent Management Platform (CMP) enables you to harmonize your marketing and data 
                  strategy with legal requirements.</p>
                  <h2>Register now for Usercentrics</h2>  
-                 <form target="_blank" method="GET" action="https://usercentrics.com/pricing/?partnerid=o3partnerid#business-package">               
-                     <input type="hidden" name="partnerid" value="o3partnerid">
+                 <form target="_blank" method="GET" action="https://usercentrics.com/pricing/">               
                      <input style="background: #0A2; color: #fff; font-weight: bold;" type="submit" value="Register Now">
                      <p>
-                         If another employee in your company registers, please make sure to enter the O3-Shop partner ID o3partnerid in order to be able to fully use the integration. For that reason you can forward this link to them: https://usercentrics.com/pricing/?partnerid=o3partnerid#business-package
+                         If another employee in your company registers, you can forward this link to them: https://usercentrics.com/pricing/
                      </p>
                  </form>
                  '
     ],
     'thumbnail' => 'logo.png',
-    'version' => '1.0.0',
+    'version' => '1.2.3',
     'author' => 'O3-Shop',
     'events' => [],
 

@@ -4,6 +4,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v1.2.3] - 2026-12-16
+
+### Fixed
+- Removed the unfilled `partnerid=o3partnerid` placeholder and the stale `#business-paket` / `#business-package` anchor from the usercentrics links in the module description and `README.md`; the admin text no longer asks merchants to quote a partner ID.
+- `metadata.php` now reports the released version (it still said `1.0.0` for `v1.2.1` and `v1.2.2`).
+
+## [v1.2.2] - 2026-05-09
+
+### Changed
+- Release automation: `.next-bump` is excluded from the dist archive; added the product image.
+
+## [v1.2.1] - 2023-03-05
+
+- Re-tag of v1.0.0 (same commit), no code changes.
+
 ## [v1.0.0] - 2023-03-05
 
 # [O3-Shop]

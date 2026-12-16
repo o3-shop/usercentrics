@@ -2,7 +2,7 @@
 
 [![Packagist](https://img.shields.io/packagist/v/o3-shop/usercentrics.svg)](https://packagist.org/packages/o3-shop/usercentrics)
 
-This module provides the [Usercentrics](https://usercentrics.com/de/preise/?partnerid=o3partnerid#business-paket) functionality for the [O3-Shop](https://www.o3-shop.com/) allowing you to use their Consent Management Platform.
+This module provides the [Usercentrics](https://usercentrics.com/de/preise/) functionality for the [O3-Shop](https://www.o3-shop.com/) allowing you to use their Consent Management Platform.
 
 ## Usage
 
